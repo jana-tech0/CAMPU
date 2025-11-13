@@ -1,0 +1,1469 @@
+/* ================================================
+   NAVBAR — Final Matte Black Refined Version
+   ================================================ */
+
+.navbar {
+  background: #080808; /* consistent deep black background */
+  color: #fff;
+  padding: 14px 0; /* 🔹 reduced from 18px to 14px for a tighter height */
+  position: relative;
+  z-index: 50;
+  box-shadow: none;
+  border: none;
+}
+
+/* container inside navbar */
+.navbar .container {
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* main content wrapper */
+.nav-content {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* Logo on the left */
+.nav-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  font-size: 18px;
+}
+.logo-icon {
+  font-size: 22px;
+  transform: translateY(-1px);
+}
+
+/* ✅ Right-aligned navigation (all items) */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+  background: transparent;
+}
+
+/* each link (Home, About, Gallery, etc.) */
+.nav-link {
+  background: transparent;
+  border: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 15px;
+  padding: 5px 10px; /* 🔹 slightly reduced padding for better height balance */
+  cursor: pointer;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: color 0.15s ease, background 0.15s ease, transform 0.08s ease;
+}
+
+/* Hover/focus effect */
+.nav-link:hover,
+.nav-link:focus {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-1px);
+}
+
+/* Active link (highlight) */
+.nav-link.active {
+  color: #ffffff;
+  font-weight: 600;
+  position: relative;
+}
+.nav-link.active::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: #e7e800;
+  border-radius: 50%;
+  display: inline-block;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+/* Login/Register buttons */
+.nav-link.btn-outline,
+.nav-link.btn-primary {
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 6px 14px; /* 🔹 smaller for sleeker look */
+  transition: all 0.2s ease;
+}
+
+/* Outline button - border same as background (invisible) */
+.nav-link.btn-outline {
+  border: 1px solid #080808; /* 🔹 matches background */
+  color: rgba(255, 255, 255, 0.9);
+}
+.nav-link.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+/* Primary button - seamless dark tone */
+.nav-link.btn-primary {
+  border: 1px solid #080808; /* 🔹 matches background */
+  color: #fff;
+  background: transparent;
+  font-weight: 600;
+}
+.nav-link.btn-primary:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Mobile menu toggle */
+.mobile-menu-btn {
+  display: none;
+  background: #080808;
+  border: 1px solid #080808; /* 🔹 same as navbar background */
+  color: #fff;
+  padding: 6px 8px; /* 🔹 slightly smaller */
+  border-radius: 8px;
+}
+
+/* Mobile menu panel */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  background: #0b0b0b;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+.mobile-nav-link {
+  background: transparent;
+  color: #fff;
+  padding: 8px 8px; /* 🔹 reduced */
+  text-align: left;
+  border: 0;
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-content {
+    justify-content: space-between;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .mobile-menu {
+    display: flex;
+  }
+}
+
+/* Typography consistency */
+.navbar,
+.nav-link,
+.nav-logo {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+
+/* ===========================================================
+   APPROVED PROJECTS CARDS — EduProjects Unified Theme
+   =========================================================== */
+
+/* Card Container */
+.approved-projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Individual Card */
+.project-select-card {
+  background: #0b0b0b;
+  border: 1px solid #080808;
+  border-radius: 14px;
+  padding: 28px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: all 0.3s ease;
+  color: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  position: relative;
+}
+
+/* Hover effect (neon glow + lift) */
+.project-select-card:hover {
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 0 35px rgba(164, 255, 62, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Project title */
+.project-info h5 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 8px;
+  letter-spacing: 0.3px;
+}
+
+/* Short overview */
+.project-overview {
+  font-size: 0.98rem;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* Project metadata row */
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.project-meta span {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 6px 12px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+/* On hover — green border glow */
+.project-select-card:hover .project-meta span {
+  border-color: rgba(164, 255, 62, 0.3);
+}
+
+/* Upload completed state */
+.upload-completed {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid #0b0b0b;
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.upload-completed:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.upload-success {
+  color: #a4ff3e;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.uploaded-files {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.file-list {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.file-list span {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.file-list span:hover {
+  border-color: #a4ff3e;
+  color: #a4ff3e;
+}
+
+/* ===========================================================
+   RESPONSIVE DESIGN
+   =========================================================== */
+
+@media (max-width: 992px) {
+  .project-select-card {
+    padding: 24px 22px;
+  }
+
+  .project-info h5 {
+    font-size: 1.15rem;
+  }
+
+  .project-overview {
+    font-size: 0.95rem;
+  }
+
+  .project-meta {
+    gap: 8px 12px;
+    font-size: 0.88rem;
+  }
+
+  .project-meta span {
+    padding: 5px 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .project-select-card {
+    padding: 20px 18px;
+    border-radius: 10px;
+  }
+
+  .project-info h5 {
+    font-size: 1.05rem;
+  }
+
+  .project-overview {
+    font-size: 0.9rem;
+  }
+
+  .project-meta span {
+    font-size: 0.85rem;
+    padding: 4px 8px;
+  }
+
+  .file-list span {
+    font-size: 0.8rem;
+    padding: 5px 8px;
+  }
+}
+
+/* ===========================================================
+   APPROVED PROJECT CARDS — Full Black Interior Style
+   =========================================================== */
+
+.approved-projects-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Main card container */
+.project-select-card {
+  background: #0b0b0b; /* full dark tone */
+  border: 1px solid #080808;
+  border-radius: 16px;
+  padding: 28px;
+  color: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.project-select-card:hover {
+  background: rgba(255, 255, 255, 0.04);
+  transform: translateY(-5px);
+  box-shadow: 0 0 40px rgba(164, 255, 62, 0.12);
+}
+
+/* Title area */
+.project-info h5 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.project-overview {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* Meta info inside the card */
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.project-meta span {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.project-select-card:hover .project-meta span {
+  border-color: rgba(164, 255, 62, 0.4);
+}
+
+/* Inside details (faculty, submitted by, team) */
+.project-details {
+  margin-top: 15px;
+  background: #101010;
+  border-radius: 10px;
+  padding: 15px 18px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  font-size: 0.95rem;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.project-details strong {
+  color: #a4ff3e;
+  font-weight: 600;
+}
+
+/* Approved badge */
+.status-badge {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  background: #a4ff3e;
+  color: #080808;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  box-shadow: 0 0 10px rgba(164, 255, 62, 0.5);
+  letter-spacing: 0.5px;
+}
+
+/* View / Upload buttons inside card */
+.project-select-card .btn {
+  margin-top: 15px;
+  align-self: center;
+  border-radius: 999px;
+  padding: 10px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.project-select-card .btn-primary {
+  background: #a4ff3e;
+  color: #080808;
+  border: 1px solid #a4ff3e;
+}
+
+.project-select-card .btn-primary:hover {
+  background: #caff7b;
+  box-shadow: 0 0 15px rgba(164, 255, 62, 0.3);
+}
+
+/* ===========================================================
+   RESPONSIVE TWEAKS
+   =========================================================== */
+@media (max-width: 992px) {
+  .approved-projects-list {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+
+  .project-select-card {
+    padding: 22px;
+  }
+
+  .project-info h5 {
+    font-size: 1.15rem;
+  }
+
+  .project-details {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .project-select-card {
+    padding: 18px;
+    border-radius: 12px;
+  }
+
+  .project-info h5 {
+    font-size: 1.05rem;
+  }
+
+  .project-meta span {
+    font-size: 0.85rem;
+    padding: 5px 10px;
+  }
+
+  .project-details {
+    font-size: 0.85rem;
+  }
+}
+
+
+/* ===========================================================
+   PROJECT CARDS — EduProjects Dark Neon Theme
+   Fully unified with navbar + hero design
+   =========================================================== */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+/* Card Container */
+.project-card {
+  background: #0b0b0b;
+  border: 1px solid #080808;
+  border-radius: 18px;
+  padding: 28px 30px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.project-card:hover {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(164, 255, 62, 0.3);
+  box-shadow: 0 0 35px rgba(164, 255, 62, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Project Title */
+.project-card h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+/* Status Badge */
+.project-status {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  background: #a4ff3e;
+  color: #080808;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  box-shadow: 0 0 12px rgba(164, 255, 62, 0.5);
+  letter-spacing: 0.5px;
+}
+
+/* Info Tags Row */
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.project-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.85);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  transition: all 0.3s ease;
+}
+
+.project-tag:hover {
+  border-color: rgba(164, 255, 62, 0.3);
+  color: #a4ff3e;
+}
+
+/* Description */
+.project-description {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 20px;
+}
+
+/* Divider line */
+.project-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 16px 0;
+}
+
+/* Footer info (faculty, team, etc.) */
+.project-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.project-footer strong {
+  color: #a4ff3e;
+}
+
+/* ===========================================================
+   RESPONSIVENESS
+   =========================================================== */
+@media (max-width: 992px) {
+  .project-card {
+    padding: 24px 22px;
+  }
+
+  .project-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .project-description {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .project-card {
+    padding: 20px 18px;
+    border-radius: 14px;
+  }
+
+  .project-card h3 {
+    font-size: 1.05rem;
+  }
+
+  .project-tag {
+    font-size: 0.85rem;
+    padding: 5px 10px;
+  }
+
+  .project-description {
+    font-size: 0.88rem;
+  }
+
+  .project-footer {
+    font-size: 0.85rem;
+  }
+}
+
+
+/* ===========================================================
+   PROJECT UPLOAD FORM — EduProjects Dark Neon Theme
+   Matches hero + dashboard design
+   Fully responsive and professional
+   =========================================================== */
+
+.upload-form-card {
+  background: #0b0b0b;
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 40px 35px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  border: 1px solid #080808;
+  margin-top: 30px;
+  transition: all 0.3s ease;
+}
+
+.upload-form-card:hover {
+  border-color: rgba(164, 255, 62, 0.2);
+  box-shadow: 0 0 40px rgba(164, 255, 62, 0.1);
+}
+
+/* Header */
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #a4ff3e;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.form-description {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Form Layout */
+.project-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Form Row (side-by-side for large screens) */
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Labels */
+.form-label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Inputs & Textareas */
+.form-input,
+.form-select,
+.form-textarea {
+  background: #101010;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  width: 100%;
+  outline: none;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: #a4ff3e;
+  box-shadow: 0 0 8px rgba(164, 255, 62, 0.25);
+}
+
+.form-textarea {
+  resize: vertical;
+}
+
+/* Dropdown styling */
+.form-select {
+  cursor: pointer;
+}
+
+/* Team Members Section */
+.team-member-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.team-member-row .form-input {
+  flex: 1;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #a4ff3e;
+  color: #080808;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #bfff60;
+  box-shadow: 0 0 15px rgba(164, 255, 62, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.btn-error {
+  background: #ff4c4c;
+  border: none;
+  color: #fff;
+}
+
+.btn-error:hover {
+  background: #ff6666;
+}
+
+.btn-sm {
+  padding: 6px 14px;
+  font-size: 0.85rem;
+}
+
+/* ===========================================================
+   RESPONSIVE DESIGN
+   =========================================================== */
+
+@media (max-width: 992px) {
+  .upload-form-card {
+    padding: 30px 25px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .upload-form-card {
+    padding: 25px 18px;
+    border-radius: 12px;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+  }
+
+  .form-input,
+  .form-select,
+  .form-textarea {
+    font-size: 0.9rem;
+    padding: 9px 12px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .team-member-row {
+    flex-direction: column;
+  }
+}
+
+
+/* ===========================================================
+   FINAL UPLOAD SECTION — Compact Version (Same Theme)
+   =========================================================== */
+
+.final-upload-section {
+  background: #0b0b0b;
+  color: #ffffff;
+  padding: 40px 30px; /* reduced padding */
+  border-radius: 16px;
+  border: 1px solid #080808;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  margin-top: 30px;
+  max-width: 1100px; /* keep centered, limited width */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Heading */
+.final-upload-section h3 {
+  font-size: 1.5rem; /* slightly smaller */
+  font-weight: 700;
+  color: #a4ff3e;
+  margin-bottom: 10px;
+}
+
+.section-description {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Upload grid layout */
+.upload-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px; /* tighter */
+  margin-bottom: 30px;
+}
+
+/* Upload card */
+.upload-card {
+  background: #101010;
+  border: 1px solid #080808;
+  border-radius: 12px;
+  padding: 18px 15px; /* smaller */
+  color: rgba(255, 255, 255, 0.9);
+  transition: all 0.3s ease;
+  position: relative;
+  text-align: left;
+}
+
+.upload-card:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(164, 255, 62, 0.25);
+  box-shadow: 0 0 20px rgba(164, 255, 62, 0.1);
+}
+
+/* Upload header */
+.upload-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.upload-header h4 {
+  font-size: 0.95rem; /* smaller title */
+  color: #ffffff;
+}
+
+.required-badge {
+  background: #a4ff3e;
+  color: #080808;
+  font-weight: 600;
+  font-size: 0.7rem;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.optional-badge {
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.7rem;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.upload-card p {
+  font-size: 0.85rem; /* smaller text */
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+/* Upload success message */
+.upload-success {
+  background: rgba(164, 255, 62, 0.12);
+  color: #a4ff3e;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 0.85rem;
+  margin-top: 8px;
+  text-align: center;
+  border: 1px solid rgba(164, 255, 62, 0.25);
+}
+
+/* Upload summary */
+.upload-summary {
+  background: #101010;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 16px 18px; /* smaller */
+  margin-bottom: 25px;
+}
+
+.upload-summary h4 {
+  color: #a4ff3e;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.summary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.summary-item {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.summary-item.completed {
+  background: rgba(164, 255, 62, 0.08);
+  color: #a4ff3e;
+  border-left: 3px solid #a4ff3e;
+}
+
+.summary-item.pending {
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.75);
+  border-left: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Buttons */
+.upload-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+
+.upload-actions .btn {
+  border-radius: 999px;
+  padding: 8px 20px; /* smaller */
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #a4ff3e;
+  color: #080808;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #bfff60;
+  box-shadow: 0 0 12px rgba(164, 255, 62, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Info section */
+.upload-info {
+  background: rgba(255, 255, 255, 0.04);
+  padding: 14px 16px;
+  border-radius: 10px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.upload-info strong {
+  color: #a4ff3e;
+}
+
+/* Responsive tweaks */
+@media (max-width: 992px) {
+  .final-upload-section {
+    padding: 30px 25px;
+    max-width: 95%;
+  }
+
+  .upload-card {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  .final-upload-section {
+    padding: 24px 16px;
+  }
+
+  .upload-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .upload-card {
+    padding: 14px 12px;
+  }
+
+  .upload-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+/* ===============================================
+   FACULTY PROJECT DETAIL PAGE — EduProjects Style
+   =============================================== */
+
+.faculty-project-detail-page {
+  background: #080808; /* same as hero/navbar */
+  color: #ffffff;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.faculty-project-detail-page .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 1rem;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.breadcrumb-link {
+  color: #a4ff3e;
+  text-decoration: none;
+}
+
+.breadcrumb-link:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-separator {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* Review Layout */
+.review-container {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+/* Main Project Details */
+.project-details-section {
+  flex: 1;
+  background: #0b0b0b;
+  border-radius: 12px;
+  padding: 25px;
+  border: 1px solid #101010;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Header */
+.project-header {
+  margin-bottom: 25px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 15px;
+}
+
+.project-title-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.project-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.project-meta {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Status badge */
+.status-badge {
+  font-size: 0.8rem;
+  text-transform: capitalize;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background: rgba(255, 255, 255, 0.1);
+  color: #f5f5f5;
+}
+
+.status-badge.approved {
+  background: rgba(164, 255, 62, 0.15);
+  color: #a4ff3e;
+  border: 1px solid rgba(164, 255, 62, 0.25);
+}
+
+.status-badge.rejected {
+  background: rgba(255, 80, 80, 0.15);
+  color: #ff8080;
+  border: 1px solid rgba(255, 80, 80, 0.25);
+}
+
+/* Tabs */
+.project-detail-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 10px 16px;
+  border-radius: 8px 8px 0 0;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.tab-btn.active {
+  background: #101010;
+  color: #a4ff3e;
+  font-weight: 600;
+  border-bottom: 2px solid #a4ff3e;
+}
+
+/* Cards and grids */
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.detail-card {
+  background: #101010;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 16px;
+  transition: all 0.25s ease;
+}
+
+.detail-card:hover {
+  background: rgba(255, 255, 255, 0.04);
+  transform: translateY(-2px);
+}
+
+.detail-card h3 {
+  color: #a4ff3e;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.detail-card p,
+.description-content {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.detail-card.full-width {
+  grid-column: span 2;
+}
+
+/* Team Members */
+.team-members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.team-member-item {
+  background: #0c0c0c;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.member-number {
+  background: #a4ff3e;
+  color: #080808;
+  font-weight: 700;
+  padding: 8px 10px;
+  border-radius: 50%;
+  font-size: 0.85rem;
+}
+
+.member-details {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+}
+
+/* Documents Grid */
+.documents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 15px;
+}
+
+.document-card {
+  background: #0c0c0c;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.document-card:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.document-icon {
+  font-size: 1.8rem;
+  color: #a4ff3e;
+}
+
+.document-info h4 {
+  color: #ffffff;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.document-info p {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 8px;
+}
+
+/* Sidebar */
+.review-sidebar {
+  width: 320px;
+  background: #0b0b0b;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #101010;
+}
+
+.action-card h3 {
+  font-size: 1.2rem;
+  color: #a4ff3e;
+  margin-bottom: 12px;
+}
+
+.remarks-section textarea {
+  width: 100%;
+  background: #101010;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 10px;
+  resize: none;
+  font-size: 0.9rem;
+}
+
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-primary,
+.btn-success {
+  background: #a4ff3e;
+  color: #080808;
+  border: none;
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+  background: #bfff60;
+  box-shadow: 0 0 12px rgba(164, 255, 62, 0.3);
+}
+
+.btn-error {
+  background: rgba(255, 70, 70, 0.85);
+  color: #fff;
+  border: none;
+}
+
+.btn-error:hover {
+  background: rgba(255, 100, 100, 0.9);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Navigation */
+.navigation-actions {
+  margin-top: 30px;
+  text-align: left;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .review-container {
+    flex-direction: column;
+  }
+  .review-sidebar {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .project-title {
+    font-size: 1.4rem;
+  }
+
+  .tab-btn {
+    font-size: 0.85rem;
+    padding: 8px 10px;
+  }
+
+  .detail-card {
+    padding: 14px;
+  }
+
+  .btn {
+    font-size: 0.85rem;
+  }
+
+  .review-sidebar {
+    padding: 16px;
+  }
+}
+
+
